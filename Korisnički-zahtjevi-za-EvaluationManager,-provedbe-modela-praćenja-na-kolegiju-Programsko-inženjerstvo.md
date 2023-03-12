@@ -16,8 +16,9 @@
     <td>Funkcije proizvoda</td>
     <td>Softver za evidenciju provedbe modela praćenja omogućuje generiranje tablice svih studenta<br>
         te dali dobivaju pravo za potpis i dali imaju pravo da dobiju ocjenu iz kolegija. U programu<br>
-        se može filtrirati ime i prezime, suma bodova, bodovi po elementu modela praćenja i drugi podaci studenata. <br>
-        Nastavnici mogu te podatke spremiti u dokumente u obliku teksta ili slike, spremiti te izmijeniti</td>
+        se može filtrirati ime i prezime, suma bodova, bodovi po elementu modela praćenja i drugi podaci <br>
+        studenata. Nastavnici mogu te podatke spremiti u dokumente u obliku teksta ili slike, <br>
+        spremiti te izmijeniti</td>
   </tr>
 <tr>
   <th valign="top">3.</th>
@@ -31,11 +32,13 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Za pristup sustavu nastavnik se treba prijaviti i na raspolaganju će imati samo kojegije na kojim predaje</td>
+    <td align="left">Za pristup sustavu nastavnik se treba prijaviti <br>
+                     i na raspolaganju će imati samo kojegije na kojim predaje</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Zaštita od neovlaštenog pristupa podacima kolegija te zaštita podataka studenata koji su upisali taj kolegij</td>
+    <td align="left">Zaštita od neovlaštenog pristupa podacima kolegija<br>
+                     te zaštita podataka studenata koji su upisali taj kolegij</td>
   </tr>
   <tr>
     <td>Prioritet</td>
@@ -59,7 +62,8 @@
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Nastavnik će imati mogućnost definiranja vlastitog izgleda predloša pomoću markdown sintakse</td>
+    <td align="left">Nastavnik će imati mogućnost definiranja<br>
+                     vlastitog izgleda predloša pomoću markdown sintakse</td>
   </tr>
   <tr>
     <td>Prioritet</td>
@@ -78,11 +82,13 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Definiranje elemenata i izmjena modela praćenja te bodovne skale</td>
+    <td align="left">Definiranje elemenata i izmjena modela<br>
+                     praćenja te bodovne skale</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Nastavnik će imati mogućnost definiranja i promjene modela praćenja te bodovne skale <br>za tekuće i buduće godine pojedinih kolegija</td>
+    <td align="left">Nastavnik će imati mogućnost definiranja i <br>
+      promjene modela praćenja te bodovne skale <br>za tekuće i buduće godine pojedinih kolegija</td>
   </tr>
   <tr>
     <td>Prioritet</td>
@@ -105,7 +111,8 @@
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Nastavnik će imati mogućnost definiranja vlastitog izgleda predloša pomoću markdown sintakse</td>
+    <td align="left">Nastavnik će imati mogućnost definiranja <br>
+                     vlastitog izgleda predloša pomoću markdown sintakse</td>
   </tr>
   <tr>
     <td>Prioritet</td>
@@ -124,11 +131,13 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Mogućnost skupnog unosa postojećih podataka studenata iz baze podataka</td>
+    <td align="left">Mogućnost skupnog unosa postojećih podataka<br>
+                     studenata iz baze podataka</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Nastavnik će imati mogućnost iz baze podataka povući podatke studenata koji su ostvarili uvjete<br>
+    <td align="left">Nastavnik će imati mogućnost iz baze podataka<br>
+                     povući podatke studenata koji su ostvarili uvjete<br>
                      za upis u tekuću akademsku godinu u kolegij</td>
   </tr>
   <tr>
