@@ -164,7 +164,7 @@
     <td align="left">Nastavnik će imati mogućnost unosa bodova pojedinim studentima. <br>
                      Nakon što su svi elementi praćenja upisani, sustav po bodovnoj <br>
                      skali prikazuje ocijenu u zadnjem stupcu tablice.<br>
-                     Nakon što nastavnik unese podatak stvara se digitalni otisak na 
+                     Nakon što nastavnik unese podatak stvara se digitalni otisak na<br>
                      temelju njegovog korisničkog računa.</td>
   </tr>
   <tr>
@@ -184,12 +184,15 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Automatsko generiranje izvještaja kontinuiranog praćenja</td>
+    <td align="left">Automatsko generiranje izvještaja<br>
+                     kontinuiranog praćenja</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Kada su svi bodovi uneseni, nastavniku se otvara mogućnost stvaranja izvještaja iz podataka studenata.<br>
-                     Izvještaj može sadržavati sve podatke ili dio podataka na temelju upita koji definira nastavink, kao <br>
+    <td align="left">Kada su svi bodovi uneseni, nastavniku se otvara mogućnost <br>
+                     stvaranja izvještaja iz podataka studenata.<br>
+                     Izvještaj može sadržavati sve podatke ili dio podataka <br>
+                     na temelju upita koji definira nastavink, kao <br>
                      što su svi učenici s ocijenom 1.</td>
   </tr>
   <tr>
@@ -209,12 +212,14 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Prikaz statističkih podataka o uspjehu generacije studenata</td>
+    <td align="left">Prikaz statističkih podataka <br>
+                    o uspjehu generacije studenata</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Sustav će prikazati statističke podatke u grafičkom obliku. Prikazi će sadržaviti grafove <br>
-                     histograma kao što je broj studenta koji ostvare ocijenu po ocijeni i slični prikazi</td>
+    <td align="left">Sustav će prikazati statističke podatke u grafičkom obliku.<br>
+                     Prikazi će sadržaviti grafove histograma kao što je broj <br>
+                     studenta koji ostvare ocijenu po ocijeni i slični prikazi</td>
   </tr>
   <tr>
     <td>Prioritet</td>
@@ -233,11 +238,13 @@
   </tr>
   <tr>
     <td>Zahtjev</td>
-    <td align="left">Stvaranje tekstualnih ili grafičkih dokumenta iz izvještaja</td>
+    <td align="left">Stvaranje tekstualnih ili grafičkih dokumenta<br>
+                     iz izvještaja</td>
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Nastavnik će imati mogućnost stvaranja PDF ili PNG/JPG dokument iz izvještaja <br>
+    <td align="left">Nastavnik će imati mogućnost stvaranja PDF ili<br>
+                     PNG/JPG dokument iz izvještaja <br>
                      kojega može proslijediti studentima da si provjere bodovno stanje</td>
   </tr>
   <tr>
@@ -261,8 +268,9 @@
   </tr>
   <tr>
     <td>Obrazloženje</td>
-    <td align="left">Program će automatski odjaviti trenutnog prijavljenog korisnika nakog što <br>
-                     vremenski brojač dođe do 0 sekundi. Nakon odjave počinje vremenski brojač <br>
+    <td align="left">Program će automatski odjaviti trenutnog <br>
+                      prijavljenog korisnika nakog što vremenski brojač <br>
+                    dođe do 0 sekundi. Nakon odjave počinje vremenski brojač <br>
                      koji kad odbroji svoje postavljeno vrijeme gasi program</td>
   </tr>
   <tr>
