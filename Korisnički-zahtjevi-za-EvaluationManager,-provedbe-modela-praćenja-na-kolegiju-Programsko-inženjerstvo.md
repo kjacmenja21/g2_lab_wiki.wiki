@@ -7,12 +7,17 @@
   <tr>
     <td>2.1</td>
     <td>Perspektiva proizvoda</td>
-    <td>Softver za evidenciju provedbe modela praćenja u potpunosti samostalno radi kao cijelina, <br>koristi C# programski jezik, programiran je za Windows operacijski sustav te pristupa bazi podataka preko SQL.</td>
+    <td>Softver za evidenciju provedbe modela praćenja u potpunosti samostalno radi kao cijelina, <br>
+        koristi C# programski jezik, programiran je za Windows operacijski sustav te pristupa bazi<br>
+        podataka preko SQL.</td>
   </tr>
   <tr>
     <td>2.2</td>
     <td>Funkcije proizvoda</td>
-    <td>Softver za evidenciju provedbe modela praćenja omogućuje generiranje tablice svih studenta <br>te dali dobivaju pravo za potpis i dali imaju pravo da dobiju ocjenu iz kolegija. U programu se može filtrirati ime i prezime, suma bodova, bodovi po elementu modela praćenja i drugi podaci studenata. Nastavnici mogu te podatke spremiti u dokumente u obliku teksta ili slike, spremiti te izmijeniti</td>
+    <td>Softver za evidenciju provedbe modela praćenja omogućuje generiranje tablice svih studenta<br>
+        te dali dobivaju pravo za potpis i dali imaju pravo da dobiju ocjenu iz kolegija. U programu<br>
+        se može filtrirati ime i prezime, suma bodova, bodovi po elementu modela praćenja i drugi podaci studenata. <br>
+        Nastavnici mogu te podatke spremiti u dokumente u obliku teksta ili slike, spremiti te izmijeniti</td>
   </tr>
 <tr>
   <th valign="top">3.</th>
